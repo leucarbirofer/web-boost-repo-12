@@ -4,3 +4,4 @@ console.log('Node.js backend');
 // feature 3 update 0f94a28c-38c8-4604-83ab-a355a7388b42
 // feature 4 update 6ba77272-3ad7-4893-914f-05396965c38f
 // feature 5 update 0f894af6-12ad-49e8-aa26-ab6ee515d96c
+// feature 6 update cb73862b-dacc-498e-bef7-dc47a2a179c3
